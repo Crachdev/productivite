@@ -10,6 +10,7 @@ Petit outil personnel d'aide à la productivité, pensé pour les personnes qui 
 - **Trier** : la boîte se traite une note à la fois : aujourd'hui, plus tard ou à jeter.
 - **Aujourd'hui** : trois priorités au maximum.
 - **Démarrer** : une première action de moins de 2 minutes, puis un minuteur de 5 minutes.
+- **Pomodoro** : des cycles de travail (15 min par défaut, réglable jusqu'à 25) suivis d'une pause (3 min par défaut, jusqu'à 5), avec une pause de 15 minutes après 4 cycles. Pas de série à ne pas casser.
 - **« J'ai pensé à autre chose »** : note une pensée parasite sans quitter la tâche en cours.
 - Aucune série à ne pas casser, aucun retard en rouge.
 - Sauvegarde et restauration par fichier.
